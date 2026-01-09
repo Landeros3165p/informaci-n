@@ -1,3 +1,8 @@
 nombre Mateo Lander Bustmante Rosales 
 Carrera : Ingenieria en redes digitales
 edad: 19 años
+
+
+hobbies: jugar videojuegos
+color fav: verde
+comida: hamburguesa
